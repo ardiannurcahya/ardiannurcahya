@@ -176,10 +176,10 @@
   <text class="window-title" x="205" y="22" text-anchor="middle">language-distribution</text>
 
   <rect x="24" y="52" width="362" height="7" rx="3.5" fill="#1b1e27"/>
-  <rect x="24.00" y="52" width="132.95" height="7" fill="#3776AB"/>
-  <rect x="156.95" y="52" width="73.41" height="7" fill="#00ADD8"/>
-  <rect x="230.36" y="52" width="61.35" height="7" fill="#DA5B0B"/>
-  <rect x="291.71" y="52" width="58.77" height="7" fill="#3178c6"/>
+  <rect x="24.00" y="52" width="132.94" height="7" fill="#3776AB"/>
+  <rect x="156.94" y="52" width="73.41" height="7" fill="#00ADD8"/>
+  <rect x="230.35" y="52" width="61.35" height="7" fill="#DA5B0B"/>
+  <rect x="291.70" y="52" width="58.78" height="7" fill="#3178c6"/>
   <rect x="350.48" y="52" width="17.91" height="7" fill="#f1e05a"/>
   <circle cx="28" cy="84" r="3.5" fill="#3776AB"/>
   <text x="42" y="88" class="text">Python</text>
