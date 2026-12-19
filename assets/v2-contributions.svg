@@ -145,7 +145,7 @@
     <g transform="translate(0, 0)">
       <rect class="hud-card" width="220" height="28"/>
       <text class="hud-title" x="10" y="18">TOTAL_ACTIVITY:</text>
-      <text class="hud-val" fill="#34d399" x="112" y="19">2111+ COMMITS &amp; PRS</text>
+      <text class="hud-val" fill="#34d399" x="112" y="19">2121+ COMMITS &amp; PRS</text>
     </g>
 
     <!-- Metric 2: Peak Velocity -->
@@ -159,7 +159,7 @@
     <g transform="translate(490, 0)">
       <rect class="hud-card" width="246" height="28"/>
       <text class="hud-title" x="10" y="18">CONSISTENCY_RATE:</text>
-      <text class="hud-val" fill="#38bdf8" x="138" y="19">56.0% DAYS ACTIVE</text>
+      <text class="hud-val" fill="#38bdf8" x="138" y="19">56.3% DAYS ACTIVE</text>
     </g>
   </g>
 
@@ -544,7 +544,7 @@
     <rect x="776.2" y="98.0" width="11" height="11" rx="2.8" fill="#131622" stroke="#1e2233" stroke-width="0.8"/>
     <rect x="776.2" y="112.2" width="11" height="11" rx="2.8" fill="#131622" stroke="#1e2233" stroke-width="0.8"/>
     <rect x="776.2" y="126.4" width="11" height="11" rx="2.8" fill="#064e3b" stroke="#059669" stroke-width="0.8"/>
-    <rect x="776.2" y="140.6" width="11" height="11" rx="2.8" fill="#131622" stroke="#1e2233" stroke-width="0.8"/>
+    <rect x="776.2" y="140.6" width="11" height="11" rx="2.8" fill="#064e3b" stroke="#059669" stroke-width="0.8"/>
     <rect x="776.2" y="154.8" width="11" height="11" rx="2.8" fill="#064e3b" stroke="#059669" stroke-width="0.8"/>
     <rect x="776.2" y="169.0" width="11" height="11" rx="2.8" fill="#131622" stroke="#1e2233" stroke-width="0.8"/>
     <rect x="776.2" y="183.2" width="11" height="11" rx="2.8" fill="#131622" stroke="#1e2233" stroke-width="0.8"/>
